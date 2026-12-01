@@ -18,7 +18,7 @@ nvim/
         ├── filetype.lua        # 文件类型增强（markdown/csv/log）
         ├── formatter.lua       # conform.nvim 格式化
         ├── git.lua             # Git 工具（gitsigns/blame/diffview）
-        ├── lsp.lua             # LSP（mason/lspconfig/inlay-hints/lazydev）
+        ├── lsp.lua             # LSP（mason/lspconfig/inlay hints/lazydev）
         ├── telescope.lua       # telescope 模糊查找器
         ├── terminal.lua        # toggleterm 终端
         ├── testing.lua         # vim-test 测试运行
@@ -37,7 +37,6 @@ nvim/
 | `nvim-treesitter/nvim-treesitter` (`main`) | Neovim 0.12+ parser/query 管理；启用高亮与缩进 |
 | `nvim-treesitter/nvim-treesitter-textobjects` (`main`) | 语法文本对象与跳转 |
 | `nvim-treesitter/nvim-treesitter-context` | 代码上下文提示 |
-| `MysticalDevil/inlay-hints.nvim` | LSP inlay 提示（gopls） |
 | `mason-org/mason.nvim` | LSP/DAP/linter 安装器 |
 | `neovim/nvim-lspconfig` | LSP 客户端配置 |
 | `folke/lazydev.nvim` | Lua 语言服务增强 |
@@ -132,7 +131,7 @@ nvim/
 - **折叠**：nvim-ufo 基于 tree-sitter / LSP 的智能折叠
 - **会话**：auto-session 自动保存工作区状态
 - **测试**：vim-test 集成 toggleterm，Go 测试配置 `-count=1 -gcflags=all=-l`
-- **LSP**：mason 管理语言服务，gopls 启用完整 inlay hints
+- **LSP**：mason 管理语言服务，gopls 启用完整 inlay hints，`gH` 切换当前 buffer 的提示
 
 ## 参考
 
