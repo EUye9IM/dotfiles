@@ -1,7 +1,14 @@
 # 注意：本文件会被覆盖，机器相关配置一律写在 ~/.zshenv：
-#   - PATH：本机专属目录 path=(/opt/xxx/bin $path)
 #   - 代理地址：export PROXY_SERVER='http://127.0.0.1:<port>'
 #   - 其它：API key、账号、内网地址
+#
+# 本机 PATH 模板（放 ~/.zshenv）：
+#   [[ -f ~/.zsh/15_path.zsh ]] && source ~/.zsh/15_path.zsh
+#   path=(
+#       # /opt/xxx/bin
+#       # "$HOME/.xxx/bin"
+#       $path
+#   )
 
 for file in ~/.zsh/*.zsh; do
 	source $file
